@@ -5,11 +5,13 @@ and performance analysis projects.
 
 ## Projects
 
-1. IPL Performance Analysis
-2. RCB Performance Analysis
-3. Cristiano Ronaldo Career Analysis
-4. Real Madrid Season Analysis
-5. English Premier League Analysis
+1. Cristiano Ronaldo Professional football Career Analysis.
+2. Indian Premier League Year Wise (2022 - 2026) Analysis.
+3. Premier League Year Wise (2000 - 2025) Analysis.
+4. Ranji, Vijay Hazare, Syed Musthaq Ali Trophies (2010 - 2025) Analysis.
+5. Real Madrid Club de Futbol Analysis.
+6. Royal Challengers Bengaluru (2008 - 2026) Analysis.
+7. Virat Kohli Professional Cricket Career Analysis.
 
 ## Technologies
 
@@ -17,5 +19,4 @@ and performance analysis projects.
 - NumPy
 - Pandas
 - Matplotlib
-- Seaborn
-- Plotly
+- Polars
